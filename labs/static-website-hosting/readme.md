@@ -51,6 +51,28 @@ Azure generated a Primary Endpoint for accessing the website.
 
 Uploaded the website files into the special `$web` container.
 
+## What I Learned
+
+This lab helped me understand how Azure Blob Storage can be used to host a static website and how the different storage components work together.
+
+A few key things I learned:
+
+- **Storage Accounts:** A Storage Account provides the overall environment for storing data and hosting services in Azure.
+- **Containers:** Containers organize blobs within a Storage Account. The `$web` container is specifically used to store files for an Azure static website.
+- **Blobs:** Individual files uploaded to a container are stored as blobs. In this lab, `index.html` and `404.html` were the blobs used for the website.
+- **Static Website Hosting:** Azure can host static website files without requiring a traditional web server to manage.
+- **Primary Endpoint:** Enabling static website hosting generates an endpoint that visitors can use to access the website.
+- **Error Handling:** I learned how to configure a custom 404 page so visitors receive a helpful message when they try to access a page that doesn't exist.
+- **Blob Properties:** I explored how properties such as Content Type (`text/html`) and Access Tier (`Hot`) describe how Azure stores and serves files.
+
+### My Biggest Takeaway
+
+I initially thought of the Storage Account, container, and blob as different settings within Azure. After working through the lab, I understand how they relate to one another.
+
+I like to think of it as a filing cabinet: the Storage Account is the cabinet, the container is a drawer, and each blob is an individual file inside it.
+
+This lab gave me practical experience navigating the Azure portal, configuring a storage service, deploying website files, and testing the results.
+
 The container holds the HTML documents that Azure serves when someone visits the website.
 
 ### 4. Updating Website Content
