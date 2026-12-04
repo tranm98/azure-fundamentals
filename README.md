@@ -52,7 +52,7 @@ The following screenshots document the Azure Static Website Hosting lab, from in
 ### 01 | Storage Account
 Created the Azure Storage Account used to host the static website.
 
-![Storage Account](screenshots/01-storage-account.png)
+![Storage Account](./screenshots/01-storage-account.png)
 
 **File:** `screenshots/01-storage-account.png`
 
