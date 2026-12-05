@@ -51,6 +51,10 @@ Azure generated a Primary Endpoint for accessing the website.
 
 Uploaded the website files into the special `$web` container.
 
+### 4. Updating Website Content
+
+Modified the original `index.html` file
+
 ## What I Learned
 
 This lab helped me understand how Azure Blob Storage can be used to host a static website and how the different storage components work together.
@@ -104,7 +108,3 @@ The following screenshots document the Azure Static Website Hosting lab, from in
 ![Index Page Properties](./screenshots/06-index-properties.png)
 
 The container holds the HTML documents that Azure serves when someone visits the website.
-
-### 4. Updating Website Content
-
-Modified the original `index.html` file
