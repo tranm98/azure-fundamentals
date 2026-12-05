@@ -73,6 +73,36 @@ I like to think of it as a filing cabinet: the Storage Account is the cabinet, t
 
 This lab gave me practical experience navigating the Azure portal, configuring a storage service, deploying website files, and testing the results.
 
+## 📸 Screenshots & Lab Evidence
+
+The following screenshots document the Azure Static Website Hosting lab, from initial storage configuration to testing the deployed website.
+
+---
+
+### 01 | Storage Account
+
+![Storage Account](./screenshots/01-storage-account.png)
+
+### 02 | Web Container
+
+![Web Container Files](./screenshots/02-web-container-files.png)
+
+### 03 | Live Website — Version 2
+
+![Version 2 Live](./screenshots/03-404-version-2-live.png)
+
+### 04 | Custom 404 Page
+
+![Custom 404 Page](./screenshots/04-05-custom-404.png)
+
+### 05 | 404 Blob Properties
+
+![404 Page Properties](./screenshots/05-404-properties.png)
+
+### 06 | Index Blob Properties
+
+![Index Page Properties](./screenshots/06-index-properties.png)
+
 The container holds the HTML documents that Azure serves when someone visits the website.
 
 ### 4. Updating Website Content
