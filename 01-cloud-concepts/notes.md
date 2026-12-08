@@ -134,7 +134,77 @@ You commit to using certain resources for a specified period. In exchange, you m
 
 This can be useful when an organization knows it will need certain resources consistently and wants more predictable costs.
 
-## Key Takeaways
+## 7. Benefits of Cloud Computing
+
+Cloud computing isn't just about not having to buy your own servers. There are several other benefits that make it useful for businesses, especially when it comes to keeping services running, handling changes in demand, and managing resources.
+
+### High Availability
+
+High availability is about keeping a service up and running with as little downtime as possible.
+
+Think about an online store. If one server has a problem, you don't want the entire website to become unavailable. Cloud providers offer options like redundancy and availability zones to help reduce the chance of an outage affecting everything.
+
+**Mental note:** Availability is about whether a service is accessible when people need it.
+
+### Scalability and Elasticity
+
+We already covered scalability in Section 5, but there's another term worth knowing: elasticity.
+
+Scalability is the ability to increase or decrease resources based on demand. Elasticity is the ability to adjust those resources as demand changes, often automatically.
+
+**Example:** Imagine that same boutique during Black Friday. It needs more registers when customers start piling in, but it doesn't need all of them running once the rush is over.
+
+That's the general idea behind elasticity: resources can adjust to what's actually needed instead of staying at peak capacity all the time.
+
+### Reliability
+
+Reliability is about how dependable a service is, including how well it handles problems and recovers when something goes wrong.
+
+Cloud providers offer features like backups, replication, and disaster recovery to help protect data and restore services.
+
+**Example:** If a business experiences a system failure, having backups and a recovery plan can make a huge difference. Instead of losing everything, it has a way to restore its data and get back up and running.
+
+**Mental note:** High availability is about keeping a service accessible. Reliability is about being dependable, even when things don't go as planned.
+
+### Predictability
+
+One thing businesses need to be able to do is plan ahead. Cloud computing provides tools that help organizations monitor their resource usage, estimate costs, and keep track of performance.
+
+For example, a business can look at its previous usage to get an idea of what its cloud bill might look like next month.
+
+Of course, costs aren't automatically predictable just because you're using the cloud. If a business isn't monitoring its resources, it can still end up with a surprisingly expensive bill. (Definitely something to remember!)
+
+### Security and Governance
+
+Moving to the cloud doesn't mean security becomes someone else's problem entirely. Remember the shared responsibility model? That still applies here.
+
+Cloud providers offer tools to help protect resources, such as encryption, firewalls, identity management, and access controls. Organizations are still responsible for making sure their own data and access permissions are properly managed.
+
+Governance is a little different. It's about setting rules and making sure cloud resources are being used the way an organization intends.
+
+**Example:** A company might restrict who can access certain resources or create policies that prevent employees from deploying resources in unapproved regions.
+
+### Manageability
+
+Manageability is about how easy it is to manage and maintain cloud resources.
+
+Instead of having to do everything manually, administrators can use tools like the Azure portal, command-line tools, templates, and automation.
+
+**Example:** When I created my Azure storage account for the static website lab, I used the Azure portal to configure the storage account and enable static website hosting. That's one example of managing cloud resources through a graphical interface.
+
+Administrators can also automate repetitive tasks, which saves time and helps keep things consistent.
+
+### Sustainability
+
+Sustainability is about using resources more efficiently and reducing unnecessary waste.
+
+Cloud providers operate large datacenters and can optimize how computing resources are used. Businesses can also scale down or shut off resources when they aren't needed instead of keeping extra hardware running all the time.
+
+**Example:** If a business only needs additional computing power during busy periods, it can reduce those resources when demand drops.
+
+**Mental note:** The cloud can help organizations use resources more efficiently, but that doesn't mean unlimited cloud usage has no environmental impact.
+
+## 8. Key Takeaways
 
 - Cloud computing provides services like virtual machines, databases, and storage over the internet.
 - Organizations can avoid large upfront infrastructure costs and reduce the amount of physical hardware they need to maintain.
@@ -142,5 +212,7 @@ This can be useful when an organization knows it will need certain resources con
 - IaaS, PaaS, and SaaS differ in how much of the underlying environment the provider manages.
 - Public, private, hybrid, and multicloud describe different ways organizations use cloud infrastructure.
 - Consumption-based pricing means paying for the resources you actually use.
-- Scalability allows organizations to adjust resources based on demand.
+- Scalability allows organizations to adjust resources based on demand, while elasticity can automate those adjustments.
+- High availability is about keeping services accessible, while reliability is about being dependable and recovering when problems occur.
+- Cloud tools can help organizations monitor costs and performance, manage resources, apply security controls, and use resources more efficiently.
 - A company can provide SaaS to its customers while relying on another provider's cloud infrastructure behind the scenes.
