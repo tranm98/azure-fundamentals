@@ -120,7 +120,7 @@ With cloud computing, the organization can scale up when demand increases and sc
 
 This is one of the reasons cloud computing is so useful: organizations don't necessarily need to maintain enough physical hardware to handle their maximum possible demand all the time.
 
-## 6. Cloud Pricing Models
+## 6. Cloud Pricing Models + Business Model Expenses
 
 There are different pricing approaches depending on how an organization wants to use and pay for its resources.
 
@@ -133,6 +133,18 @@ You pay for the resources you consume without making a long-term commitment. Thi
 You commit to using certain resources for a specified period. In exchange, you may receive discounted pricing compared to pay-as-you-go rates.
 
 This can be useful when an organization knows it will need certain resources consistently and wants more predictable costs.
+
+## Capital Expenses(CapEx)
+This refers to money spent on major, long=term assets: equipment, technology or even property. It's basically a lumpsum of money paid upfront, or through financing, that is a purchase that benefits the company for more than one tax year, a fixed asset.
+
+It appears on a balance sheet and is considered an asset for accounting purposes. It can deprciate overtime, so the IRS expects it to be deducted over a number of years.
+
+Real world examples are: you might need a larger work space, more equipment or maybe even a vehicle.
+
+## Operating Expenses (OpEx)
+These are costs that a company incurs overtime, from just normal business operations. These include and are not limited to rent, electric bill, payroll and insurance. They can be fixed or a variable and are used for a certain duration of time. 
+
+OpEx resides on an income statement, as an expense for accounting purposes. So because of this the IRS will allow businesses that earn a profit to deduct expenses.
 
 ## 7. Benefits of Cloud Computing
 
@@ -216,3 +228,4 @@ Cloud providers operate large datacenters and can optimize how computing resourc
 - High availability is about keeping services accessible, while reliability is about being dependable and recovering when problems occur.
 - Cloud tools can help organizations monitor costs and performance, manage resources, apply security controls, and use resources more efficiently.
 - A company can provide SaaS to its customers while relying on another provider's cloud infrastructure behind the scenes.
+- Cloud computing can shift spending from large upfront capital investments toward ongoing operational expenses. It doesn't mean a company eliminates all CapEx.
